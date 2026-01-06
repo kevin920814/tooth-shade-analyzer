@@ -1,0 +1,3 @@
+echo streamlit> requirements.txt
+echo opencv-python>> requirements.txt
+echo numpy>> requirements.txt
